@@ -1,5 +1,8 @@
-### dev
-Guide and code base for development
+### master
+Latest guide and code base live on `openliberty.io`
+
+### qa
+Guide and code base for verification before commit to master
 
 ### draft-open-liberty-cafe-4
 Guide and code base for prototype version which contains Kitchen, Order, Status, and OpenLibertyCafe services
